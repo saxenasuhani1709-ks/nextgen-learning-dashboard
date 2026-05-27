@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next-Gen Learning Dashboard
 
-## Getting Started
+A futuristic student learning dashboard built with modern web technologies, featuring responsive UI, smooth animations, and server-rendered data.
 
-First, run the development server:
+## Tech Stack
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Next.js (App Router)
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- Supabase
+- Lucide React
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Bento Grid Dashboard Layout
+- Responsive Design (Desktop, Tablet, Mobile)
+- Dynamic Course Data from Supabase
+- Server-Side Data Fetching using Next.js Server Components
+- Animated Course Progress Bars
+- Smooth Framer Motion Animations
+- Sidebar & Bottom Navigation
+- Skeleton Loading States
+- Graceful Error Handling
+- Dark Futuristic UI
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Architecture Decisions
 
-## Learn More
+### Server Components
+Course data is fetched using Next.js Server Components to improve performance and enable secure server-side rendering with Supabase.
 
-To learn more about Next.js, take a look at the following resources:
+### Component Modularity
+The UI is divided into reusable components such as:
+- Sidebar
+- BottomNav
+- BentoGrid
+- HeroTile
+- CourseCard
+- ActivityTile
+- SkeletonCard
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Responsive Design
+- Desktop (>1024px): Full sidebar and Bento layout
+- Tablet (768px–1024px): Collapsed icon sidebar and 2-column grid
+- Mobile (<768px): Bottom navigation and single-column layout
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Environment Variables
 
-## Deploy on Vercel
+Create a `.env.local` file:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```env
+NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
